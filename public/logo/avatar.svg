@@ -1,0 +1,11 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <rect width="400" height="400" fill="#0A0A0A"/>
+  <!-- Gold border accent -->
+  <rect x="12" y="12" width="376" height="376" stroke="#C9A86A" stroke-width="1.5" stroke-opacity="0.3"/>
+  <!-- Large V mark -->
+  <path d="M60 100L200 310L340 100" stroke="#C9A86A" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90 100H310" stroke="#C9A86A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M140 200H260" stroke="#C9A86A" stroke-width="8" stroke-linecap="round" stroke-opacity="0.6"/>
+  <!-- V2I text -->
+  <text x="200" y="370" font-family="Montserrat, sans-serif" font-weight="800" font-size="18" letter-spacing="8" fill="#C9A86A" opacity="0.5" text-anchor="middle">V2I</text>
+</svg>
